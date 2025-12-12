@@ -17,5 +17,272 @@
     "newsletter": "Join our newsletter",
     "newsletter_tagline": "Receive the latest news and offers directly in your inbox.",
     "copyright": "© {year} CyberShield Guardian. All rights reserved."
+  },
+  "home": {
+    "heroTitle": "Your Digital Guardian Angel",
+    "heroSubtitle": "Empowering you to navigate the digital world safely. We help you detect and prevent online threats like deepfakes, fake profiles, and phishing scams.",
+    "startProtection": "Start Your Protection",
+    "threatsTitle": "Understand the Threats",
+    "threatsSubtitle": "Knowledge is the first line of defense. Learn about the most common online dangers.",
+    "learnMore": "Learn More",
+    "threats": {
+      "deepfakes": {
+        "title": "Deepfakes",
+        "description": "AI-manipulated media used in scams and misinformation campaigns."
+      },
+      "fakeProfiles": {
+        "title": "Fake Profiles",
+        "description": "Fraudulent social media accounts for catfishing and identity theft."
+      },
+      "phishing": {
+        "title": "Phishing",
+        "description": "Deceptive emails and messages designed to steal your personal information."
+      }
+    },
+    "preventionTitle": "Practical Prevention Strategies",
+    "preventionSubtitle": "Simple steps you can take to significantly boost your online security.",
+    "prevention": {
+      "tip1": {
+        "title": "Enable 2FA",
+        "description": "Add an extra layer of security to your accounts with Two-Factor Authentication."
+      },
+      "tip2": {
+        "title": "Verify Sources",
+        "description": "Always double-check the sender or creator of content before trusting it."
+      },
+      "tip3": {
+        "title": "Use Strong Passwords",
+        "description": "Create unique and complex passwords for each of your online accounts."
+      },
+      "tip4": {
+        "title": "Beware of Suspicious Links",
+        "description": "Avoid clicking on links or downloading attachments from unknown sources."
+      }
+    },
+    "testimonialsTitle": "Stories from Our Community",
+    "testimonialsSubtitle": "Hear from users who've successfully navigated online threats with our help.",
+    "testimonials": {
+      "person1": {
+        "role": "Small Business Owner",
+        "quote": "I lost $5,000 to a deepfake video call – CyberShield Guardian helped me spot the signs early and protected my business from further attacks."
+      },
+      "person2": {
+        "role": "Student",
+        "quote": "A fake profile tried to scam me online. Thanks to the analysis tools, I verified it was a fake and reported it before any harm was done."
+      },
+      "person3": {
+        "role": "Enterprise Manager",
+        "quote": "The training modules are fantastic. Our team's awareness of phishing attacks has increased by over 80% since we started using the platform."
+      }
+    }
+  },
+  "deepfake": {
+    "heroTitle": "Unmasking Deepfakes",
+    "heroSubtitle": "Learn to identify and protect yourself from AI-manipulated videos, audio, and images designed to deceive.",
+    "whatAreDeepfakes": {
+      "title": "What Are Deepfakes?",
+      "p1": "Deepfakes are synthetic media in which a person in an existing image or video is replaced with someone else's likeness. Leveraging powerful machine learning and artificial intelligence techniques, they can produce highly realistic and convincing content.",
+      "p2": "Initially a novelty, deepfake technology is now increasingly used for malicious purposes, including scams, political misinformation, and personal harassment. For example, scammers have used deepfake audio to impersonate executives and authorize fraudulent wire transfers, costing companies millions."
+    },
+    "howToProtect": {
+      "title": "How to Protect Yourself",
+      "item1": {
+        "title": "Verify the Source",
+        "description": "Always question the origin of suspicious media. Check if the content has been published on official channels or reported by trusted news outlets."
+      },
+      "item2": {
+        "title": "Look for Visual Inconsistencies",
+        "description": "Pay close attention to details like unnatural eye movements, awkward facial expressions, poor lip-syncing, and weird blurring or distortion around the face."
+      },
+      "item3": {
+        "title": "Listen for Audio Cues",
+        "description": "Deepfake audio may sound flat, lack emotional variation, or have strange background noise and artifacts. Use headphones for a closer listen."
+      }
+    },
+    "analysisTool": {
+      "title": "Deepfake Analysis Tool",
+      "description": "Use our interactive tool to assess the likelihood of media being a deepfake.",
+      "uploadDescription": "Upload video/image/audio for AI detection"
+    },
+    "checklist": {
+      "item1": "Does the video show unnatural blinking patterns (too much or too little)?",
+      "item2": "Is the audio perfectly synchronized with lip movements?",
+      "item3": "Does the skin appear too smooth or have unusual textures?",
+      "item4": "Are there inconsistent shadows or lighting on the face?",
+      "item5": "Is the source of the media reputable and verified?",
+      "item6": "Do the facial expressions match the emotional tone of the audio?",
+      "item7": "Does the audio sound robotic, flat, or have strange artifacts?",
+      "item8": "Is this a public figure making an unusual request or statement?"
+    }
+  },
+  "fakeProfiles": {
+    "heroTitle": "Exposing Fake Profiles",
+    "heroSubtitle": "Learn to spot and report fraudulent social media profiles before they cause harm.",
+    "danger": {
+      "title": "The Danger of Fake Profiles",
+      "p1": "Fake profiles are used in a wide range of malicious activities, from romance scams (catfishing) to spreading disinformation and committing financial fraud. Scammers create compelling but entirely fabricated personas to build trust and manipulate their targets."
+    },
+    "howToSpot": {
+      "title": "How to Spot a Fake",
+      "item1": {
+        "title": "Analyze Profile Pictures",
+        "description": "Use reverse image search tools (like Google Images) to see if the photo has been stolen from someone else's profile or a stock photo website."
+      },
+      "item2": {
+        "title": "Examine Profile Details",
+        "description": "Look for red flags like a recently created account, a low number of friends, generic interests, and a lack of tagged photos or posts from others."
+      },
+      "item3": {
+        "title": "Be Wary of Requests",
+        "description": "Never send money or share sensitive personal information with someone you've only met online, no matter how convincing their story is."
+      }
+    },
+    "analysisTool": {
+      "title": "Fake Profile Analyzer",
+      "description": "Use this checklist to evaluate the authenticity of a social media profile.",
+      "uploadDescription": "Upload profile picture for reverse image search"
+    },
+    "checklist": {
+      "item1": "Have you performed a reverse image search on the profile picture?",
+      "item2": "Is the profile very new with few friends or connections?",
+      "item3": "Does the profile have a sparse or inconsistent posting history?",
+      "item4": "Is the personal information vague or generic?",
+      "item5": "Are the friends/followers also suspicious-looking or from diverse, unconnected locations?",
+      "item6": "Does their story have inconsistencies or seem too good to be true?",
+      "item7": "Have they requested money, gift cards, or personal financial information?"
+    }
+  },
+  "phishing": {
+    "heroTitle": "Don't Get Hooked by Phishing",
+    "heroSubtitle": "Recognize and avoid deceptive emails, texts, and websites designed to steal your sensitive information.",
+    "whatIsPhishing": {
+      "title": "What is Phishing?",
+      "p1": "Phishing is a type of social engineering attack where an attacker sends a fraudulent message designed to trick a person into revealing sensitive information. These messages often appear to come from reputable sources like banks, social media sites, or even your own company."
+    },
+    "howToAvoid": {
+      "title": "How to Avoid the Bait",
+      "item1": {
+        "title": "Scrutinize the Sender",
+        "description": "Carefully examine the sender's email address. Scammers often use domains that are similar to, but not exactly the same as, the legitimate organization."
+      },
+      "item2": {
+        "title": "Inspect Links Before Clicking",
+        "description": "Hover your mouse over any links to see the actual URL they lead to. If the destination doesn't match the link text or looks suspicious, don't click it."
+      },
+      "item3": {
+        "title": "Be Cautious with Attachments",
+        "description": "Never open attachments from unsolicited emails. They can contain malware that can infect your device and steal your data."
+      }
+    },
+    "analysisTool": {
+      "title": "Phishing Attempt Scanner",
+      "description": "Use this checklist to analyze a suspicious email or message.",
+      "textAnalysisDescription": "Paste email content for analysis"
+    },
+    "checklist": {
+      "item1": "Does the sender's email address look suspicious or slightly different from a known contact?",
+      "item2": "Does the message use urgent or threatening language to pressure you into action?",
+      "item3": "Does the message use a generic greeting like \"Dear Customer\" instead of your name?",
+      "item4": "Did you hover over the link to see if the destination URL is different from the displayed text?",
+      "item5": "Are there spelling or grammar mistakes in the message?",
+      "item6": "Is the message an unexpected or unusual request, like asking for a password or financial details?",
+      "item7": "Does the email contain an unsolicited attachment?"
+    }
+  },
+  "training": {
+    "heroTitle": "Your Personalized Training Hub",
+    "heroSubtitle": "Sharpen your cybersecurity skills with our adaptive, gamified training modules.",
+    "achievementsTitle": "Your Achievements",
+    "availableModules": "Available Modules",
+    "progress": "Progress",
+    "completed": "Completed",
+    "startTraining": "Start Training",
+    "continueTraining": "Continue Training",
+    "modules": {
+      "phishing": {
+        "title": "Phishing Simulation",
+        "description": "Test your skills at identifying phishing emails in a safe, simulated environment."
+      },
+      "deepfake": {
+        "title": "Deepfake Detection 101",
+        "description": "Learn the fundamental techniques to spot AI-manipulated media."
+      },
+      "passwords": {
+        "title": "Secure Password Practices",
+        "description": "Master the art of creating and managing strong, unique passwords."
+      },
+      "privacy": {
+        "title": "Social Media Privacy",
+        "description": "Configure your social media accounts for maximum privacy and security."
+      }
+    }
+  },
+  "community": {
+    "heroTitle": "Community Forum",
+    "heroSubtitle": "Share experiences, ask questions, and learn from others in the fight against cyber threats.",
+    "recentDiscussions": "Recent Discussions",
+    "newPost": "New Post",
+    "readMore": "Read More",
+    "searchForum": "Search Forum",
+    "searchPlaceholder": "Search for topics or users...",
+    "forumRules": {
+      "title": "Forum Rules",
+      "rule1": "1. Be respectful to all members.",
+      "rule2": "2. Do not share personal information.",
+      "rule3": "3. Do not post malicious links.",
+      "rule4": "4. Report suspicious activity."
+    },
+    "posts": {
+      "post1": {
+        "title": "Almost fell for a deepfake audio scam today!",
+        "excerpt": "Just got a call that sounded exactly like my boss asking for an urgent money transfer. I remembered the tips from the training module and asked a security question he wouldn't know. It was a fake! Stay vigilant everyone."
+      },
+      "post2": {
+        "title": "Question about reverse image searching",
+        "excerpt": "I'm trying to verify a profile on a dating app. The analysis tool here is great, but does anyone have tips for what to do when the reverse image search comes up with no results? Does that mean it's likely a real photo?"
+      },
+      "post3": {
+        "title": "New Phishing Email Pretending to be Netflix",
+        "excerpt": "Heads up, there's a new phishing scam making the rounds. It's an email that looks like it's from Netflix, saying your account is on hold. The link goes to a very convincing fake login page. I've reported it."
+      }
+    }
+  },
+  "login": {
+    "title": "Login",
+    "description": "Enter your email below to login to your account",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "forgotPassword": "Forgot your password?",
+    "loginButton": "Login",
+    "loginWithGoogle": "Login with Google",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up"
+  },
+  "analysisTool": {
+    "clickToUpload": "Click to upload",
+    "dragAndDrop": "or drag and drop",
+    "fileTypes": "Video, Image, or Audio File",
+    "pastePlaceholder": "Paste the suspicious text here...",
+    "interactiveChecklist": "Interactive Checklist",
+    "analyzeButton": "Analyze",
+    "credibilityScore": "Credibility Score",
+    "credibility": "Credibility",
+    "risk": {
+      "low": "Low Risk",
+      "medium": "Medium Risk",
+      "high": "High Risk"
+    },
+    "advice": {
+      "low": "This source appears to be legitimate. Continue to be cautious, but no immediate red flags were detected based on your checklist.",
+      "medium": "There are some suspicious signs. Proceed with caution. Double-check the source and consider seeking a second opinion.",
+      "high": "High risk detected. It is strongly advised to not trust this source. Block the source, report it if possible, and do not share any personal information."
+    }
+  },
+  "chatbot": {
+    "ariaLabel": "Open support chatbot",
+    "title": "AI Support Chatbot",
+    "welcomeMessage": "Hello! I'm your AI assistant for cybersecurity questions. How can I help you today?",
+    "inputPlaceholder": "Ask a security question...",
+    "errorMessage": "Sorry, something went wrong. Please try again."
   }
 }

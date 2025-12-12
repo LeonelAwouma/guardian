@@ -8,6 +8,7 @@ import { ScrollArea } from '@/components/ui/scroll-area';
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Bot, User, Send } from 'lucide-react';
 import { communityChatbotSupport } from '@/ai/flows/community-chatbot-support';
+import { useTranslation } from '@/contexts/language-context';
 
 interface Message {
   role: 'user' | 'bot';
@@ -15,6 +16,7 @@ interface Message {
 }
 
 export function Chatbot() {
+  const { t } = useTranslation();
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState('');
@@ -36,7 +38,7 @@ export function Chatbot() {
       const botMessage: Message = { role: 'bot', content: response.answer };
       setMessages(prev => [...prev, botMessage]);
     } catch (error) {
-      const errorMessage: Message = { role: 'bot', content: 'Sorry, something went wrong. Please try again.' };
+      const errorMessage: Message = { role: 'bot', content: t('chatbot.errorMessage') };
       setMessages(prev => [...prev, errorMessage]);
       console.error('Chatbot error:', error);
     } finally {
@@ -59,14 +61,14 @@ export function Chatbot() {
         <Button
           variant="default"
           className="fixed bottom-4 right-4 z-50 h-14 w-14 rounded-full shadow-lg bg-accent text-accent-foreground hover:bg-accent/90"
-          aria-label="Open support chatbot"
+          aria-label={t('chatbot.ariaLabel')}
         >
           <Bot className="h-6 w-6" />
         </Button>
       </SheetTrigger>
       <SheetContent className="flex flex-col">
         <SheetHeader>
-          <SheetTitle className="flex items-center gap-2"><Bot /> AI Support Chatbot</SheetTitle>
+          <SheetTitle className="flex items-center gap-2"><Bot /> {t('chatbot.title')}</SheetTitle>
         </SheetHeader>
         <ScrollArea className="flex-1 pr-4 -mr-6" >
           <div className="space-y-4 py-4" ref={scrollAreaRef}>
@@ -75,7 +77,7 @@ export function Chatbot() {
                 <AvatarFallback><Bot size={18} /></AvatarFallback>
               </Avatar>
               <div className="rounded-lg bg-muted p-3 text-sm">
-                <p>Hello! I'm your AI assistant for cybersecurity questions. How can I help you today?</p>
+                <p>{t('chatbot.welcomeMessage')}</p>
               </div>
             </div>
             {messages.map((message, index) => (
@@ -125,7 +127,7 @@ export function Chatbot() {
             <Input
               value={input}
               onChange={e => setInput(e.target.value)}
-              placeholder="Ask a security question..."
+              placeholder={t('chatbot.inputPlaceholder')}
               disabled={isLoading}
               autoComplete="off"
             />

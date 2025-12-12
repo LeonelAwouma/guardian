@@ -10,6 +10,7 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Label } from './ui/label';
 import { cn } from '@/lib/utils';
 import { Textarea } from './ui/textarea';
+import { useTranslation } from '@/contexts/language-context';
 
 type ChecklistItem = {
   id: string;
@@ -38,6 +39,7 @@ export function ThreatAnalysisTool({
   textAnalysisDescription = 'Paste content for analysis',
   maxUploadSize,
 }: ThreatAnalysisToolProps) {
+  const { t } = useTranslation();
   const [checkedItems, setCheckedItems] = useState<Set<string>>(new Set());
   const [analysisResult, setAnalysisResult] = useState<{ score: number; advice: string; level: 'low' | 'medium' | 'high' } | null>(null);
 
@@ -76,13 +78,13 @@ export function ThreatAnalysisTool({
 
     if (scorePercentage > 75) {
       level = 'low';
-      advice = "This source appears to be legitimate. Continue to be cautious, but no immediate red flags were detected based on your checklist.";
+      advice = t('analysisTool.advice.low');
     } else if (scorePercentage > 40) {
       level = 'medium';
-      advice = "There are some suspicious signs. Proceed with caution. Double-check the source and consider seeking a second opinion.";
+      advice = t('analysisTool.advice.medium');
     } else {
       level = 'high';
-      advice = "High risk detected. It is strongly advised to not trust this source. Block the source, report it if possible, and do not share any personal information.";
+      advice = t('analysisTool.advice.high');
     }
     setAnalysisResult({ score: scorePercentage, advice, level });
   };
@@ -112,8 +114,8 @@ export function ThreatAnalysisTool({
               <label htmlFor="dropzone-file" className="flex h-full w-full cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-dashed bg-muted hover:bg-muted/80">
                 <div className="flex flex-col items-center justify-center pt-5 pb-6">
                   <UploadCloud className="mb-4 h-8 w-8 text-muted-foreground" />
-                  <p className="mb-2 text-sm text-muted-foreground"><span className="font-semibold">Click to upload</span> or drag and drop</p>
-                  <p className="text-xs text-muted-foreground">Video, Image, or Audio File {maxUploadSize && `(Max ${maxUploadSize}MB)`}</p>
+                  <p className="mb-2 text-sm text-muted-foreground"><span className="font-semibold">{t('analysisTool.clickToUpload')}</span> {t('analysisTool.dragAndDrop')}</p>
+                  <p className="text-xs text-muted-foreground">{t('analysisTool.fileTypes')} {maxUploadSize && `(Max ${maxUploadSize}MB)`}</p>
                 </div>
                 <input id="dropzone-file" type="file" className="hidden" />
               </label>
@@ -124,12 +126,12 @@ export function ThreatAnalysisTool({
         {allowTextAnalysis && (
             <div className="space-y-2">
                 <Label>{textAnalysisDescription}</Label>
-                <Textarea placeholder="Paste the suspicious text here..." rows={5} />
+                <Textarea placeholder={t('analysisTool.pastePlaceholder')} rows={5} />
             </div>
         )}
 
         <div className="space-y-4">
-          <Label>Interactive Checklist</Label>
+          <Label>{t('analysisTool.interactiveChecklist')}</Label>
           <div className="space-y-2 rounded-md border p-4">
             {checklistItems.map(item => (
               <div key={item.id} className="flex items-center space-x-2">
@@ -143,24 +145,24 @@ export function ThreatAnalysisTool({
         </div>
         
         <div className="text-center">
-            <Button onClick={handleAnalyze}>Analyze</Button>
+            <Button onClick={handleAnalyze}>{t('analysisTool.analyzeButton')}</Button>
         </div>
 
         {analysisResult && (
           <div className="space-y-4">
             <div className="space-y-2">
-              <Label>Credibility Score</Label>
+              <Label>{t('analysisTool.credibilityScore')}</Label>
               <Progress value={scorePercentage} className={progressClassName} />
-              <p className="text-center text-sm text-muted-foreground">{Math.round(scorePercentage)}% Credibility</p>
+              <p className="text-center text-sm text-muted-foreground">{Math.round(scorePercentage)}% {t('analysisTool.credibility')}</p>
             </div>
             <Alert variant={analysisResult.level === 'high' ? 'destructive' : 'default'}>
               {analysisResult.level === 'low' && <FileCheck2 className="h-4 w-4" />}
               {analysisResult.level === 'medium' && <HelpCircle className="h-4 w-4" />}
               {analysisResult.level === 'high' && <AlertCircle className="h-4 w-4" />}
               <AlertTitle>
-                {analysisResult.level === 'low' && 'Low Risk'}
-                {analysisResult.level === 'medium' && 'Medium Risk'}
-                {analysisResult.level === 'high' && 'High Risk'}
+                {analysisResult.level === 'low' && t('analysisTool.risk.low')}
+                {analysisResult.level === 'medium' && t('analysisTool.risk.medium')}
+                {analysisResult.level === 'high' && t('analysisTool.risk.high')}
               </AlertTitle>
               <AlertDescription>{analysisResult.advice}</AlertDescription>
             </Alert>

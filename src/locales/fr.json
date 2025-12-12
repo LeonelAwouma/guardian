@@ -17,5 +17,272 @@
     "newsletter": "Rejoignez notre newsletter",
     "newsletter_tagline": "Recevez les dernières nouvelles et offres directement dans votre boîte de réception.",
     "copyright": "© {year} CyberShield Guardian. Tous droits réservés."
+  },
+  "home": {
+    "heroTitle": "Votre ange gardien numérique",
+    "heroSubtitle": "Vous donner les moyens de naviguer dans le monde numérique en toute sécurité. Nous vous aidons à détecter et à prévenir les menaces en ligne telles que les deepfakes, les faux profils et les escroqueries par hameçonnage.",
+    "startProtection": "Commencez votre protection",
+    "threatsTitle": "Comprendre les menaces",
+    "threatsSubtitle": "La connaissance est la première ligne de défense. Découvrez les dangers en ligne les plus courants.",
+    "learnMore": "En savoir plus",
+    "threats": {
+      "deepfakes": {
+        "title": "Deepfakes",
+        "description": "Médias manipulés par l'IA utilisés dans les escroqueries et les campagnes de désinformation."
+      },
+      "fakeProfiles": {
+        "title": "Faux profils",
+        "description": "Comptes de médias sociaux frauduleux pour le catfishing et le vol d'identité."
+      },
+      "phishing": {
+        "title": "Hameçonnage",
+        "description": "E-mails et messages trompeurs conçus pour voler vos informations personnelles."
+      }
+    },
+    "preventionTitle": "Stratégies de prévention pratiques",
+    "preventionSubtitle": "Des mesures simples que vous pouvez prendre pour renforcer considérablement votre sécurité en ligne.",
+    "prevention": {
+      "tip1": {
+        "title": "Activer 2FA",
+        "description": "Ajoutez une couche de sécurité supplémentaire à vos comptes avec l'authentification à deux facteurs."
+      },
+      "tip2": {
+        "title": "Vérifier les sources",
+        "description": "Vérifiez toujours l'expéditeur ou le créateur du contenu avant de lui faire confiance."
+      },
+      "tip3": {
+        "title": "Utiliser des mots de passe forts",
+        "description": "Créez des mots de passe uniques et complexes pour chacun de vos comptes en ligne."
+      },
+      "tip4": {
+        "title": "Méfiez-vous des liens suspects",
+        "description": "Évitez de cliquer sur des liens ou de télécharger des pièces jointes provenant de sources inconnues."
+      }
+    },
+    "testimonialsTitle": "Histoires de notre communauté",
+    "testimonialsSubtitle": "Écoutez les utilisateurs qui ont réussi à déjouer les menaces en ligne avec notre aide.",
+    "testimonials": {
+      "person1": {
+        "role": "Propriétaire de petite entreprise",
+        "quote": "J'ai perdu 5 000 $ à cause d'un appel vidéo deepfake - CyberShield Guardian m'a aidé à repérer les signes tôt et a protégé mon entreprise contre de nouvelles attaques."
+      },
+      "person2": {
+        "role": "Étudiant",
+        "quote": "Un faux profil a tenté de m'escroquer en ligne. Grâce aux outils d'analyse, j'ai vérifié que c'était un faux et je l'ai signalé avant que tout dommage ne soit causé."
+      },
+      "person3": {
+        "role": "Chef d'entreprise",
+        "quote": "Les modules de formation sont fantastiques. La sensibilisation de notre équipe aux attaques de phishing a augmenté de plus de 80 % depuis que nous avons commencé à utiliser la plateforme."
+      }
+    }
+  },
+  "deepfake": {
+    "heroTitle": "Démasquer les Deepfakes",
+    "heroSubtitle": "Apprenez à identifier et à vous protéger des vidéos, de l'audio et des images manipulés par l'IA conçus pour tromper.",
+    "whatAreDeepfakes": {
+      "title": "Que sont les Deepfakes ?",
+      "p1": "Les deepfakes sont des médias synthétiques dans lesquels une personne dans une image ou une vidéo existante est remplacée par l'apparence de quelqu'un d'autre. En s'appuyant sur de puissantes techniques d'apprentissage automatique et d'intelligence artificielle, ils peuvent produire un contenu très réaliste et convaincant.",
+      "p2": "Initialement une nouveauté, la technologie deepfake est maintenant de plus en plus utilisée à des fins malveillantes, notamment les escroqueries, la désinformation politique et le harcèlement personnel. Par exemple, des escrocs ont utilisé l'audio deepfake pour se faire passer pour des dirigeants et autoriser des virements frauduleux, coûtant des millions aux entreprises."
+    },
+    "howToProtect": {
+      "title": "Comment se protéger",
+      "item1": {
+        "title": "Vérifier la source",
+        "description": "Remettez toujours en question l'origine des médias suspects. Vérifiez si le contenu a été publié sur des canaux officiels ou signalé par des organes de presse de confiance."
+      },
+      "item2": {
+        "title": "Rechercher les incohérences visuelles",
+        "description": "Portez une attention particulière aux détails tels que les mouvements oculaires non naturels, les expressions faciales maladroites, la mauvaise synchronisation labiale et le flou ou la distorsion étranges autour du visage."
+      },
+      "item3": {
+        "title": "Écouter les indices audio",
+        "description": "L'audio deepfake peut sembler plat, manquer de variation émotionnelle ou présenter des bruits de fond et des artefacts étranges. Utilisez des écouteurs pour une écoute plus attentive."
+      }
+    },
+    "analysisTool": {
+      "title": "Outil d'analyse des Deepfakes",
+      "description": "Utilisez notre outil interactif pour évaluer la probabilité qu'un média soit un deepfake.",
+      "uploadDescription": "Télécharger une vidéo/image/audio pour la détection par l'IA"
+    },
+    "checklist": {
+      "item1": "La vidéo montre-t-elle des schémas de clignement non naturels (trop ou pas assez) ?",
+      "item2": "L'audio est-il parfaitement synchronisé avec les mouvements des lèvres ?",
+      "item3": "La peau semble-t-elle trop lisse ou présente-t-elle des textures inhabituelles ?",
+      "item4": "Y a-t-il des ombres ou un éclairage incohérents sur le visage ?",
+      "item5": "La source du média est-elle réputée et vérifiée ?",
+      "item6": "Les expressions faciales correspondent-elles au ton émotionnel de l'audio ?",
+      "item7": "L'audio semble-t-il robotique, plat ou présente-t-il des artefacts étranges ?",
+      "item8": "S'agit-il d'une personnalité publique faisant une demande ou une déclaration inhabituelle ?"
+    }
+  },
+  "fakeProfiles": {
+    "heroTitle": "Exposer les faux profils",
+    "heroSubtitle": "Apprenez à repérer et à signaler les profils de médias sociaux frauduleux avant qu'ils ne causent des dommages.",
+    "danger": {
+      "title": "Le danger des faux profils",
+      "p1": "Les faux profils sont utilisés dans un large éventail d'activités malveillantes, des escroqueries amoureuses (catfishing) à la diffusion de désinformation et à la commission de fraudes financières. Les escrocs créent des personnages convaincants mais entièrement fabriqués pour gagner la confiance et manipuler leurs cibles."
+    },
+    "howToSpot": {
+      "title": "Comment repérer un faux",
+      "item1": {
+        "title": "Analyser les photos de profil",
+        "description": "Utilisez des outils de recherche d'images inversée (comme Google Images) pour voir if la photo a été volée sur le profil de quelqu'un d'autre ou sur un site de photos."
+      },
+      "item2": {
+        "title": "Examiner les détails du profil",
+        "description": "Recherchez des signaux d'alarme comme un compte créé récemment, un faible nombre d'amis, des intérêts génériques et un manque de photos ou de publications identifiées par d'autres."
+      },
+      "item3": {
+        "title": "Méfiez-vous des demandes",
+        "description": "N'envoyez jamais d'argent ou ne partagez jamais d'informations personnelles sensibles avec quelqu'un que vous n'avez rencontré qu'en ligne, quelle que soit la crédibilité de son histoire."
+      }
+    },
+    "analysisTool": {
+      "title": "Analyseur de faux profils",
+      "description": "Utilisez cette liste de contrôle pour évaluer l'authenticité d'un profil de média social.",
+      "uploadDescription": "Télécharger la photo de profil pour une recherche d'image inversée"
+    },
+    "checklist": {
+      "item1": "Avez-vous effectué une recherche d'image inversée sur la photo de profil ?",
+      "item2": "Le profil est-il très récent avec peu d'amis ou de relations ?",
+      "item3": "Le profil a-t-il un historique de publication clairsemé ou incohérent ?",
+      "item4": "Les informations personnelles sont-elles vagues ou génériques ?",
+      "item5": "Les amis/abonnés sont-ils également suspects ou de lieux divers et non connectés ?",
+      "item6": "Leur histoire présente-t-elle des incohérences ou semble-t-elle trop belle pour être vraie ?",
+      "item7": "Ont-ils demandé de l'argent, des cartes-cadeaux ou des informations financières personnelles ?"
+    }
+  },
+  "phishing": {
+    "heroTitle": "Ne vous faites pas hameçonner",
+    "heroSubtitle": "Reconnaissez et évitez les e-mails, textes et sites Web trompeurs conçus pour voler vos informations sensibles.",
+    "whatIsPhishing": {
+      "title": "Qu'est-ce que l'hameçonnage ?",
+      "p1": "L'hameçonnage est un type d'attaque d'ingénierie sociale où un attaquant envoie un message frauduleux conçu pour inciter une personne à révéler des informations sensibles. Ces messages semblent souvent provenir de sources réputées comme des banques, des sites de médias sociaux ou même votre propre entreprise."
+    },
+    "howToAvoid": {
+      "title": "Comment éviter l'appât",
+      "item1": {
+        "title": "Scruter l'expéditeur",
+        "description": "Examinez attentivement l'adresse e-mail de l'expéditeur. Les escrocs utilisent souvent des domaines similaires, mais pas exactement identiques, à ceux de l'organisation légitime."
+      },
+      "item2": {
+        "title": "Inspecter les liens avant de cliquer",
+        "description": "Passez votre souris sur les liens pour voir l'URL réelle vers laquelle ils mènent. Si la destination ne correspond pas au texte du lien ou semble suspecte, ne cliquez pas."
+      },
+      "item3": {
+        "title": "Soyez prudent avec les pièces jointes",
+        "description": "N'ouvrez jamais les pièces jointes d'e-mails non sollicités. Elles peuvent contenir des logiciels malveillants qui peuvent infecter votre appareil et voler vos données."
+      }
+    },
+    "analysisTool": {
+      "title": "Scanner de tentative de hameçonnage",
+      "description": "Utilisez cette liste de contrôle pour analyser un e-mail ou un message suspect.",
+      "textAnalysisDescription": "Coller le contenu de l'e-mail pour analyse"
+    },
+    "checklist": {
+      "item1": "L'adresse e-mail de l'expéditeur semble-t-elle suspecte ou légèrement différente de celle d'un contact connu ?",
+      "item2": "Le message utilise-t-il un langage urgent ou menaçant pour vous pousser à agir ?",
+      "item3": "Le message utilise-t-il une salutation générique comme « Cher client » au lieu de votre nom ?",
+      "item4": "Avez-vous survolé le lien pour voir si l'URL de destination est différente du texte affiché ?",
+      "item5": "Y a-t-il des fautes d'orthographe ou de grammaire dans le message ?",
+      "item6": "Le message est-il une demande inattendue ou inhabituelle, comme demander un mot de passe ou des informations financières ?",
+      "item7": "L'e-mail contient-il une pièce jointe non sollicitée ?"
+    }
+  },
+  "training": {
+    "heroTitle": "Votre centre de formation personnalisé",
+    "heroSubtitle": "Aiguisez vos compétences en cybersécurité avec nos modules de formation adaptatifs et ludiques.",
+    "achievementsTitle": "Vos réalisations",
+    "availableModules": "Modules disponibles",
+    "progress": "Progression",
+    "completed": "Terminé",
+    "startTraining": "Commencer la formation",
+    "continueTraining": "Continuer la formation",
+    "modules": {
+      "phishing": {
+        "title": "Simulation de hameçonnage",
+        "description": "Testez vos compétences à identifier les e-mails de hameçonnage dans un environnement simulé et sûr."
+      },
+      "deepfake": {
+        "title": "Détection de Deepfake 101",
+        "description": "Apprenez les techniques fondamentales pour repérer les médias manipulés par l'IA."
+      },
+      "passwords": {
+        "title": "Pratiques de mots de passe sécurisés",
+        "description": "Maîtrisez l'art de créer et de gérer des mots de passe forts et uniques."
+      },
+      "privacy": {
+        "title": "Confidentialité des médias sociaux",
+        "description": "Configurez vos comptes de médias sociaux pour une confidentialité et une sécurité maximales."
+      }
+    }
+  },
+  "community": {
+    "heroTitle": "Forum communautaire",
+    "heroSubtitle": "Partagez vos expériences, posez des questions et apprenez des autres dans la lutte contre les cybermenaces.",
+    "recentDiscussions": "Discussions récentes",
+    "newPost": "Nouveau message",
+    "readMore": "Lire la suite",
+    "searchForum": "Rechercher sur le forum",
+    "searchPlaceholder": "Rechercher des sujets ou des utilisateurs...",
+    "forumRules": {
+      "title": "Règles du forum",
+      "rule1": "1. Soyez respectueux envers tous les membres.",
+      "rule2": "2. Ne partagez pas d'informations personnelles.",
+      "rule3": "3. Ne publiez pas de liens malveillants.",
+      "rule4": "4. Signalez toute activité suspecte."
+    },
+    "posts": {
+      "post1": {
+        "title": "J'ai failli tomber dans une arnaque audio deepfake aujourd'hui !",
+        "excerpt": "Je viens de recevoir un appel qui ressemblait exactement à mon patron demandant un virement bancaire urgent. Je me suis souvenu des conseils du module de formation et j'ai posé une question de sécurité qu'il ne connaîtrait pas. C'était un faux ! Restez vigilants."
+      },
+      "post2": {
+        "title": "Question sur la recherche d'images inversée",
+        "excerpt": "J'essaie de vérifier un profil sur une application de rencontres. L'outil d'analyse ici est génial, mais quelqu'un a-t-il des conseils sur ce qu'il faut faire lorsque la recherche d'images inversée ne donne aucun résultat ? Cela signifie-t-il qu'il s'agit probablement d'une vraie photo ?"
+      },
+      "post3": {
+        "title": "Nouvel e-mail de phishing se faisant passer pour Netflix",
+        "excerpt": "Attention, une nouvelle arnaque par hameçonnage circule. C'est un e-mail qui ressemble à un e-mail de Netflix, indiquant que votre compte est en attente. Le lien mène à une fausse page de connexion très convaincante. Je l'ai signalé."
+      }
+    }
+  },
+  "login": {
+    "title": "Connexion",
+    "description": "Entrez votre e-mail ci-dessous pour vous connecter à votre compte",
+    "emailLabel": "E-mail",
+    "passwordLabel": "Mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "loginButton": "Connexion",
+    "loginWithGoogle": "Se connecter avec Google",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "signUp": "S'inscrire"
+  },
+  "analysisTool": {
+    "clickToUpload": "Cliquez pour télécharger",
+    "dragAndDrop": "ou glisser-déposer",
+    "fileTypes": "Fichier vidéo, image ou audio",
+    "pastePlaceholder": "Collez le texte suspect ici...",
+    "interactiveChecklist": "Liste de contrôle interactive",
+    "analyzeButton": "Analyser",
+    "credibilityScore": "Score de crédibilité",
+    "credibility": "Crédibilité",
+    "risk": {
+      "low": "Risque faible",
+      "medium": "Risque moyen",
+      "high": "Risque élevé"
+    },
+    "advice": {
+      "low": "Cette source semble légitime. Restez prudent, mais aucun signal d'alarme immédiat n'a été détecté sur la base de votre liste de contrôle.",
+      "medium": "Il y a des signes suspects. Procédez avec prudence. Vérifiez à nouveau la source et envisagez de demander un deuxième avis.",
+      "high": "Risque élevé détecté. Il est fortement conseillé de ne pas faire confiance à cette source. Bloquez la source, signalez-la si possible et ne partagez aucune information personnelle."
+    }
+  },
+  "chatbot": {
+    "ariaLabel": "Ouvrir le chatbot de support",
+    "title": "Chatbot de support IA",
+    "welcomeMessage": "Bonjour ! Je suis votre assistant IA pour les questions de cybersécurité. Comment puis-je vous aider aujourd'hui ?",
+    "inputPlaceholder": "Posez une question sur la sécurité...",
+    "errorMessage": "Désolé, une erreur s'est produite. Veuillez réessayer."
   }
 }

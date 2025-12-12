@@ -1,3 +1,4 @@
+'use client';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -5,40 +6,42 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { ArrowRight, ShieldCheck, UserCheck, MailCheck } from 'lucide-react';
 import { TestimonialCarousel } from '@/components/testimonial-carousel';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-
-const threats = [
-  {
-    title: "Deepfakes",
-    description: "AI-manipulated media used in scams and misinformation campaigns.",
-    icon: <ShieldCheck className="h-8 w-8 text-accent" />,
-    link: "/deepfake",
-    imageId: "deepfake-threat",
-  },
-  {
-    title: "Fake Profiles",
-    description: "Fraudulent social media accounts for catfishing and identity theft.",
-    icon: <UserCheck className="h-8 w-8 text-accent" />,
-    link: "/fake-profiles",
-    imageId: "fake-profile-threat",
-  },
-  {
-    title: "Phishing",
-    description: "Deceptive emails and messages designed to steal your personal information.",
-    icon: <MailCheck className="h-8 w-8 text-accent" />,
-    link: "/phishing",
-    imageId: "phishing-threat",
-  },
-];
-
-const preventionTips = [
-    { title: "Enable 2FA", description: "Add an extra layer of security to your accounts with Two-Factor Authentication." },
-    { title: "Verify Sources", description: "Always double-check the sender or creator of content before trusting it." },
-    { title: "Use Strong Passwords", description: "Create unique and complex passwords for each of your online accounts." },
-    { title: "Beware of Suspicious Links", description: "Avoid clicking on links or downloading attachments from unknown sources." },
-];
+import { useTranslation } from '@/contexts/language-context';
 
 export default function Home() {
+  const { t } = useTranslation();
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-home');
+
+  const threats = [
+    {
+      title: t('home.threats.deepfakes.title'),
+      description: t('home.threats.deepfakes.description'),
+      icon: <ShieldCheck className="h-8 w-8 text-accent" />,
+      link: "/deepfake",
+      imageId: "deepfake-threat",
+    },
+    {
+      title: t('home.threats.fakeProfiles.title'),
+      description: t('home.threats.fakeProfiles.description'),
+      icon: <UserCheck className="h-8 w-8 text-accent" />,
+      link: "/fake-profiles",
+      imageId: "fake-profile-threat",
+    },
+    {
+      title: t('home.threats.phishing.title'),
+      description: t('home.threats.phishing.description'),
+      icon: <MailCheck className="h-8 w-8 text-accent" />,
+      link: "/phishing",
+      imageId: "phishing-threat",
+    },
+  ];
+
+  const preventionTips = [
+    { title: t('home.prevention.tip1.title'), description: t('home.prevention.tip1.description') },
+    { title: t('home.prevention.tip2.title'), description: t('home.prevention.tip2.description') },
+    { title: t('home.prevention.tip3.title'), description: t('home.prevention.tip3.description') },
+    { title: t('home.prevention.tip4.title'), description: t('home.prevention.tip4.description') },
+];
 
   return (
     <div className="flex flex-col">
@@ -56,12 +59,12 @@ export default function Home() {
         )}
         <div className="absolute inset-0 bg-black/60" />
         <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white">
-          <h1 className="text-4xl font-bold md:text-6xl">Your Digital Guardian Angel</h1>
+          <h1 className="text-4xl font-bold md:text-6xl">{t('home.heroTitle')}</h1>
           <p className="mt-4 max-w-2xl text-lg text-gray-300">
-            Empowering you to navigate the digital world safely. We help you detect and prevent online threats like deepfakes, fake profiles, and phishing scams.
+            {t('home.heroSubtitle')}
           </p>
           <Button asChild size="lg" className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90">
-            <Link href="#threats">Start Your Protection</Link>
+            <Link href="#threats">{t('home.startProtection')}</Link>
           </Button>
         </div>
       </section>
@@ -69,8 +72,8 @@ export default function Home() {
       {/* Threats Overview Section */}
       <section id="threats" className="container mx-auto py-16 px-4 md:px-6">
         <div className="text-center">
-          <h2 className="text-3xl font-bold">Understand the Threats</h2>
-          <p className="mt-2 text-muted-foreground">Knowledge is the first line of defense. Learn about the most common online dangers.</p>
+          <h2 className="text-3xl font-bold">{t('home.threatsTitle')}</h2>
+          <p className="mt-2 text-muted-foreground">{t('home.threatsSubtitle')}</p>
         </div>
         <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {threats.map((threat) => {
@@ -88,12 +91,12 @@ export default function Home() {
                 <CardContent>
                   {threatImage && (
                     <div className="relative h-40 w-full mb-4 rounded-md overflow-hidden">
-                        <Image src={threatImage.imageUrl} alt={threat.title} layout="fill" objectFit="cover" data-ai-hint={threatImage.imageHint} />
+                        <Image src={threatImage.imageUrl} alt={threat.title} fill objectFit="cover" data-ai-hint={threatImage.imageHint} />
                     </div>
                   )}
                   <p className="text-muted-foreground mb-4">{threat.description}</p>
                   <Button asChild variant="outline" className="w-full">
-                    <Link href={threat.link}>Learn More <ArrowRight className="ml-2 h-4 w-4" /></Link>
+                    <Link href={threat.link}>{t('home.learnMore')} <ArrowRight className="ml-2 h-4 w-4" /></Link>
                   </Button>
                 </CardContent>
               </Card>
@@ -106,8 +109,8 @@ export default function Home() {
       <section className="bg-muted py-16">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center">
-            <h2 className="text-3xl font-bold">Practical Prevention Strategies</h2>
-            <p className="mt-2 text-muted-foreground">Simple steps you can take to significantly boost your online security.</p>
+            <h2 className="text-3xl font-bold">{t('home.preventionTitle')}</h2>
+            <p className="mt-2 text-muted-foreground">{t('home.preventionSubtitle')}</p>
           </div>
           <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
             {preventionTips.map(tip => (
@@ -128,8 +131,8 @@ export default function Home() {
       {/* Testimonials Section */}
       <section className="container mx-auto py-16 px-4 md:px-6">
         <div className="text-center">
-          <h2 className="text-3xl font-bold">Stories from Our Community</h2>
-          <p className="mt-2 text-muted-foreground">Hear from users who've successfully navigated online threats with our help.</p>
+          <h2 className="text-3xl font-bold">{t('home.testimonialsTitle')}</h2>
+          <p className="mt-2 text-muted-foreground">{t('home.testimonialsSubtitle')}</p>
         </div>
         <div className="mt-12 flex justify-center">
           <TestimonialCarousel />

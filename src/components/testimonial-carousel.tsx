@@ -8,32 +8,33 @@ import {
 } from "@/components/ui/carousel"
 import { Card, CardContent } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
-import Image from "next/image"
 import { PlaceHolderImages } from "@/lib/placeholder-images"
-
-const testimonials = [
-  {
-    name: "John D.",
-    role: "Small Business Owner",
-    quote: "I lost $5,000 to a deepfake video call – CyberShield Guardian helped me spot the signs early and protected my business from further attacks.",
-    avatarId: "testimonial-1"
-  },
-  {
-    name: "Sarah L.",
-    role: "Student",
-    quote: "A fake profile tried to scam me online. Thanks to the analysis tools, I verified it was a fake and reported it before any harm was done.",
-    avatarId: "testimonial-2"
-  },
-  {
-    name: "Michael P.",
-    role: "Enterprise Manager",
-    quote: "The training modules are fantastic. Our team's awareness of phishing attacks has increased by over 80% since we started using the platform.",
-    avatarId: "testimonial-3"
-  }
-]
+import { useTranslation } from "@/contexts/language-context"
 
 export function TestimonialCarousel() {
+    const { t } = useTranslation();
     const getImage = (id: string) => PlaceHolderImages.find(img => img.id === id);
+
+    const testimonials = [
+        {
+          name: "John D.",
+          roleKey: "home.testimonials.person1.role",
+          quoteKey: "home.testimonials.person1.quote",
+          avatarId: "testimonial-1"
+        },
+        {
+          name: "Sarah L.",
+          roleKey: "home.testimonials.person2.role",
+          quoteKey: "home.testimonials.person2.quote",
+          avatarId: "testimonial-2"
+        },
+        {
+          name: "Michael P.",
+          roleKey: "home.testimonials.person3.role",
+          quoteKey: "home.testimonials.person3.quote",
+          avatarId: "testimonial-3"
+        }
+      ]
 
     return (
         <Carousel
@@ -55,9 +56,9 @@ export function TestimonialCarousel() {
                             )}
                             <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                         </Avatar>
-                        <p className="text-sm italic text-muted-foreground mb-4">"{testimonial.quote}"</p>
+                        <p className="text-sm italic text-muted-foreground mb-4">"{t(testimonial.quoteKey)}"</p>
                         <p className="font-semibold">{testimonial.name}</p>
-                        <p className="text-xs text-muted-foreground">{testimonial.role}</p>
+                        <p className="text-xs text-muted-foreground">{t(testimonial.roleKey)}</p>
                     </CardContent>
                 </Card>
                 </div>
