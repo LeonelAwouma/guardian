@@ -1,3 +1,4 @@
+'use client';
 import { ThreatAnalysisTool } from '@/components/threat-analysis-tool';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { ShieldCheck, User, Image as ImageIcon } from 'lucide-react';
@@ -75,7 +76,7 @@ export default function FakeProfilesPage() {
                             checklistItems={checklistItems}
                             allowUpload={true}
                             uploadDescription="Upload profile picture for reverse image search"
-                            maxUploadSize={10}
+                            maxUploadSize={50}
                         />
                     </aside>
                 </div>

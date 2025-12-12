@@ -1,3 +1,4 @@
+'use client';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
@@ -97,7 +98,7 @@ export default function DeepfakePage() {
                             checklistItems={checklistItems}
                             allowUpload={true}
                             uploadDescription="Upload video/image/audio for AI detection"
-                            maxUploadSize={10}
+                            maxUploadSize={50}
                         />
                     </aside>
                 </div>
