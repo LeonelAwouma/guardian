@@ -74,6 +74,8 @@ export default function PhishingPage() {
                             description="Use this checklist to analyze a suspicious email or message."
                             checklistItems={checklistItems}
                             allowUpload={false}
+                            allowTextAnalysis={true}
+                            textAnalysisDescription="Paste email content for analysis"
                         />
                     </aside>
                 </div>

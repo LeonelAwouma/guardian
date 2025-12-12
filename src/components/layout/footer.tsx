@@ -10,7 +10,10 @@ export function Footer() {
             <Logo className="h-8 w-8 text-primary" />
             <span className="ml-3 text-xl font-bold">CyberShield Guardian</span>
           </div>
-          <div className="text-center text-sm text-muted-foreground">
+          <div className="flex gap-4">
+            {/* Social Icons can be added here */}
+          </div>
+          <div className="text-center text-sm text-muted-foreground mt-4 md:mt-0">
             © {new Date().getFullYear()} CyberShield Guardian. All rights reserved.
           </div>
         </div>

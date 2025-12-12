@@ -9,6 +9,7 @@ import { UploadCloud, FileCheck2, AlertCircle, HelpCircle } from 'lucide-react';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Label } from './ui/label';
 import { cn } from '@/lib/utils';
+import { Textarea } from './ui/textarea';
 
 type ChecklistItem = {
   id: string;
@@ -22,6 +23,8 @@ type ThreatAnalysisToolProps = {
   checklistItems: ChecklistItem[];
   allowUpload?: boolean;
   uploadDescription?: string;
+  allowTextAnalysis?: boolean;
+  textAnalysisDescription?: string;
 };
 
 export function ThreatAnalysisTool({
@@ -29,7 +32,9 @@ export function ThreatAnalysisTool({
   description,
   checklistItems,
   allowUpload = false,
-  uploadDescription = 'Upload a file for analysis'
+  uploadDescription = 'Upload a file for analysis',
+  allowTextAnalysis = false,
+  textAnalysisDescription = 'Paste content for analysis',
 }: ThreatAnalysisToolProps) {
   const [checkedItems, setCheckedItems] = useState<Set<string>>(new Set());
   const [analysisResult, setAnalysisResult] = useState<{ score: number; advice: string; level: 'low' | 'medium' | 'high' } | null>(null);
@@ -112,6 +117,13 @@ export function ThreatAnalysisTool({
               </label>
             </div>
           </div>
+        )}
+
+        {allowTextAnalysis && (
+            <div className="space-y-2">
+                <Label>{textAnalysisDescription}</Label>
+                <Textarea placeholder="Paste the suspicious text here..." rows={5} />
+            </div>
         )}
 
         <div className="space-y-4">
