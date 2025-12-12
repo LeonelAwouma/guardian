@@ -25,6 +25,7 @@ type ThreatAnalysisToolProps = {
   uploadDescription?: string;
   allowTextAnalysis?: boolean;
   textAnalysisDescription?: string;
+  maxUploadSize?: number; // in MB
 };
 
 export function ThreatAnalysisTool({
@@ -35,6 +36,7 @@ export function ThreatAnalysisTool({
   uploadDescription = 'Upload a file for analysis',
   allowTextAnalysis = false,
   textAnalysisDescription = 'Paste content for analysis',
+  maxUploadSize,
 }: ThreatAnalysisToolProps) {
   const [checkedItems, setCheckedItems] = useState<Set<string>>(new Set());
   const [analysisResult, setAnalysisResult] = useState<{ score: number; advice: string; level: 'low' | 'medium' | 'high' } | null>(null);
@@ -111,7 +113,7 @@ export function ThreatAnalysisTool({
                 <div className="flex flex-col items-center justify-center pt-5 pb-6">
                   <UploadCloud className="mb-4 h-8 w-8 text-muted-foreground" />
                   <p className="mb-2 text-sm text-muted-foreground"><span className="font-semibold">Click to upload</span> or drag and drop</p>
-                  <p className="text-xs text-muted-foreground">Video, Image, or Audio File</p>
+                  <p className="text-xs text-muted-foreground">Video, Image, or Audio File {maxUploadSize && `(Max ${maxUploadSize}MB)`}</p>
                 </div>
                 <input id="dropzone-file" type="file" className="hidden" />
               </label>

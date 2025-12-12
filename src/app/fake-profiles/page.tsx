@@ -75,6 +75,7 @@ export default function FakeProfilesPage() {
                             checklistItems={checklistItems}
                             allowUpload={true}
                             uploadDescription="Upload profile picture for reverse image search"
+                            maxUploadSize={10}
                         />
                     </aside>
                 </div>
