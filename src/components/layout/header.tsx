@@ -1,3 +1,4 @@
+"use client";
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
@@ -5,17 +6,20 @@ import { Menu } from 'lucide-react';
 import { Logo } from '@/components/icons';
 import { AuthButton } from '@/components/auth-button';
 import { LanguageSwitcher } from '@/components/language-switcher';
-
-const navLinks = [
-  { href: '/', label: 'Home' },
-  { href: '/deepfake', label: 'Deepfakes' },
-  { href: '/fake-profiles', label: 'Fake Profiles' },
-  { href: '/phishing', label: 'Phishing' },
-  { href: '/training', label: 'Training' },
-  { href: '/community', label: 'Community' },
-];
+import { useTranslation } from '@/contexts/language-context';
 
 export function Header() {
+  const { t } = useTranslation();
+
+  const navLinks = [
+    { href: '/', label: t('header.home') },
+    { href: '/deepfake', label: t('header.deepfakes') },
+    { href: '/fake-profiles', label: t('header.fakeProfiles') },
+    { href: '/phishing', label: t('header.phishing') },
+    { href: '/training', label: t('header.training') },
+    { href: '/community', label: t('header.community') },
+  ];
+
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-14 items-center">

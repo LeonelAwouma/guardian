@@ -1,0 +1,21 @@
+{
+  "header": {
+    "home": "Accueil",
+    "deepfakes": "Deepfakes",
+    "fakeProfiles": "Faux Profils",
+    "phishing": "Hameçonnage",
+    "training": "Formation",
+    "community": "Communauté"
+  },
+  "authButton": {
+    "loginSignUp": "Connexion / Inscription"
+  },
+  "footer": {
+    "tagline": "Votre partenaire de confiance pour des solutions de connectivité et de sécurité de pointe.",
+    "solutions": "Solutions",
+    "company": "Entreprise",
+    "newsletter": "Rejoignez notre newsletter",
+    "newsletter_tagline": "Recevez les dernières nouvelles et offres directement dans votre boîte de réception.",
+    "copyright": "© {year} CyberShield Guardian. Tous droits réservés."
+  }
+}

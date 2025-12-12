@@ -8,19 +8,9 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Globe } from "lucide-react";
-import { usePathname, useRouter } from "next/navigation";
 
 export function LanguageSwitcher() {
-  const router = useRouter();
-  const pathname = usePathname();
-
   const handleLanguageChange = (locale: string) => {
-    // This is a simplified approach. 
-    // In a real app, you would use a proper i18n library like next-international
-    // or next-translate which handles routing.
-    
-    // For now, we can just reload the page and maybe store preference in localStorage
-    // to be picked up by a provider. A real implementation would change the URL.
     if (typeof window !== 'undefined') {
         localStorage.setItem('locale', locale);
         window.location.reload();
