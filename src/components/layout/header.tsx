@@ -4,6 +4,7 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu } from 'lucide-react';
 import { Logo } from '@/components/icons';
 import { AuthButton } from '@/components/auth-button';
+import { LanguageSwitcher } from '@/components/language-switcher';
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -69,6 +70,7 @@ export function Header() {
         </Sheet>
         
         <div className="flex flex-1 items-center justify-end space-x-4">
+            <LanguageSwitcher />
             <AuthButton />
         </div>
       </div>
